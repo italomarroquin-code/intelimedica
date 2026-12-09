@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>Blog InteliMedica</title><link>https://www.intelimedica.ai/blog.html</link><atom:link href="https://www.intelimedica.ai/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Artículos de Italo Marroquín sobre codificación CPT® e ICD-10, Tabla de California, negociación con aseguradoras, redes de proveedores y ciclo de ingresos en Guatemala.</description><language>es</language>
+<item><title>CPT in Latin America: It was never meant to be copy-paste</title><link>https://www.intelimedica.ai/blog/cpt-en-latinoamerica-no-es-copiar-y-pegar.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/cpt-en-latinoamerica-no-es-copiar-y-pegar.html</guid>
+<pubDate>Tue, 24 Mar 2026 17:24:27 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Codificación Médica (CPT / ICD-10)</category><description>Why CPT® coding cannot be copied 1:1 from the U.S. into Latin America, the problems it causes for hospitals and payers, and the rise of the medical coding specialist.</description></item>
+<item><title>¿Realmente estamos usando la edición 2004 de la ‘Tabla de California’ en Guatemala?</title><link>https://www.intelimedica.ai/blog/tabla-de-california-2004-guatemala.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/tabla-de-california-2004-guatemala.html</guid>
+<pubDate>Wed, 11 Jun 2025 05:24:25 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Codificación Médica (CPT / ICD-10)</category><description>Evidencia de que la “Tabla de California 2004” que usan las aseguradoras en Guatemala no corresponde a la edición oficial CPT® 2004 publicada por CMS.</description></item>
+<item><title>¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo que todo Gerente General debería saber acerca de ciberseguridad</title><link>https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html</guid>
+<pubDate>Thu, 27 Mar 2025 18:37:19 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Innovación y Salud Digital</category><description>Casos reales de ciberataques a hospitales (Change Healthcare, Ascension, Clínica Delgado), su impacto y por qué los datos de los pacientes valen tanto para los hackers.</description></item>
+<item><title>Cómo afectan las guerras de precios a los proveedores hospitalarios y el rol de las aseguradoras en este fenómeno</title><link>https://www.intelimedica.ai/blog/guerras-de-precios-hospitales-y-aseguradoras.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/guerras-de-precios-hospitales-y-aseguradoras.html</guid>
+<pubDate>Mon, 17 Feb 2025 22:43:47 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Negociación y Paquetes</category><description>Cómo las guerras de precios reducen ingresos y calidad en hospitales y clínicas, el papel de las aseguradoras y 6 estrategias para mitigar su impacto.</description></item>
+<item><title>Expansión de servicios médicos: cómo evaluar y negociar con aseguradoras para nuevos tratamientos</title><link>https://www.intelimedica.ai/blog/expansion-servicios-medicos-negociar-con-aseguradoras.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/expansion-servicios-medicos-negociar-con-aseguradoras.html</guid>
+<pubDate>Thu, 26 Dec 2024 23:18:16 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Negociación y Paquetes</category><description>Guía en 5 pasos para evaluar nuevos servicios médicos y negociar su inclusión con aseguradoras: demanda, expediente, propuesta de valor y monitoreo.</description></item>
+<item><title>Detalles que no conocías sobre el cobro de procedimientos bilaterales. Mod -50</title><link>https://www.intelimedica.ai/blog/modificador-50-procedimientos-bilaterales.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/modificador-50-procedimientos-bilaterales.html</guid>
+<pubDate>Thu, 28 Nov 2024 00:26:18 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Codificación Médica (CPT / ICD-10)</category><description>Cuándo aplicar y cuándo no el modificador -50 de CPT® en procedimientos bilaterales, con ejemplos (30140-50, 77067, códigos Add On) y consejos de codificación.</description></item>
+<item><title>¿Por qué tu hospital necesita un codificador médico profesional?</title><link>https://www.intelimedica.ai/blog/por-que-su-hospital-necesita-un-codificador-medico.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/por-que-su-hospital-necesita-un-codificador-medico.html</guid>
+<pubDate>Thu, 14 Nov 2024 05:17:25 +0000</pubDate>
+<dc:creator>Italo Marroquín</dc:creator><category>Codificación Médica (CPT / ICD-10)</category><description>5 razones para contar con un codificador médico profesional: documentación precisa, facturación y reembolsos, cumplimiento normativo, mejores datos y más tiempo para el paciente.</description></item>
+<item><title>Desafíos frecuentes para las redes de proveedores: retos y soluciones en el sector de gastos médicos</title><link>https://www.intelimedica.ai/blog/desafios-redes-de-proveedores-gastos-medicos.html</link><guid isPermaLink="true">https://www.intelimedica.ai/blog/desafios-redes-de-proveedores-gastos-medicos.html</guid>
+<pubDate>Thu, 14 Nov 2024 04:29:41 +0000</pubDate>
+<dc:creator>Pami Mendizabal</dc:creator><category>Seguros y Ciclo de Ingresos</category><description>Los 5 desafíos más frecuentes de las redes de proveedores en seguros de gastos médicos (costos, satisfacción, tecnología, cumplimiento y educación) y cómo resolverlos.</description></item>
+</channel></rss>

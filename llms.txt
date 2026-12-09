@@ -1,0 +1,29 @@
+# InteliMedica
+
+> InteliMedica (Guatemala) hace la vida de los médicos más fácil: codificación médica CPT® e ICD-10, gestión del ciclo de ingresos (RCM), formularios de aseguradoras y negociación con aseguradoras para médicos, clínicas y hospitales. Fundada y dirigida por Italo Marroquín, codificador médico miembro de AAPC con más de 19 años representando a médicos ante aseguradoras en Guatemala.
+
+Contacto: WhatsApp y teléfono (502) 5000-1296 · italo.marroquin@intelimedica.ai · https://www.intelimedica.ai
+
+## Servicios
+- [Inteli-RCM](https://www.intelimedica.ai/intelircm.html): gestión completa del ciclo de ingresos para clínicas y médicos.
+- [InteliCoder](https://www.intelimedica.ai/intelicoder.html): codificación CPT® e ICD-10 de honorarios médicos y récords operatorios.
+- [InteliForms](https://www.intelimedica.ai/inteliforms.html): formularios de aseguradoras y atención al asegurado.
+- [Quiénes somos](https://www.intelimedica.ai/quienes-somos.html): perfil de Italo Marroquín.
+- [Contacto](https://www.intelimedica.ai/contacto.html): agende una cita sin costo.
+
+## Blog
+
+- [CPT in Latin America: It was never meant to be copy-paste](https://www.intelimedica.ai/blog/cpt-en-latinoamerica-no-es-copiar-y-pegar.html) (2026-03-24, Italo Marroquín): Why CPT® coding cannot be copied 1:1 from the U.S. into Latin America, the problems it causes for hospitals and payers, and the rise of the medical coding specialist.
+- [¿Realmente estamos usando la edición 2004 de la ‘Tabla de California’ en Guatemala?](https://www.intelimedica.ai/blog/tabla-de-california-2004-guatemala.html) (2025-06-11, Italo Marroquín): Evidencia de que la “Tabla de California 2004” que usan las aseguradoras en Guatemala no corresponde a la edición oficial CPT® 2004 publicada por CMS.
+- [¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo que todo Gerente General debería saber acerca de ciberseguridad](https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html) (2025-03-27, Italo Marroquín): Casos reales de ciberataques a hospitales (Change Healthcare, Ascension, Clínica Delgado), su impacto y por qué los datos de los pacientes valen tanto para los hackers.
+- [Cómo afectan las guerras de precios a los proveedores hospitalarios y el rol de las aseguradoras en este fenómeno](https://www.intelimedica.ai/blog/guerras-de-precios-hospitales-y-aseguradoras.html) (2025-02-17, Italo Marroquín): Cómo las guerras de precios reducen ingresos y calidad en hospitales y clínicas, el papel de las aseguradoras y 6 estrategias para mitigar su impacto.
+- [Expansión de servicios médicos: cómo evaluar y negociar con aseguradoras para nuevos tratamientos](https://www.intelimedica.ai/blog/expansion-servicios-medicos-negociar-con-aseguradoras.html) (2024-12-26, Italo Marroquín): Guía en 5 pasos para evaluar nuevos servicios médicos y negociar su inclusión con aseguradoras: demanda, expediente, propuesta de valor y monitoreo.
+- [Detalles que no conocías sobre el cobro de procedimientos bilaterales. Mod -50](https://www.intelimedica.ai/blog/modificador-50-procedimientos-bilaterales.html) (2024-11-28, Italo Marroquín): Cuándo aplicar y cuándo no el modificador -50 de CPT® en procedimientos bilaterales, con ejemplos (30140-50, 77067, códigos Add On) y consejos de codificación.
+- [¿Por qué tu hospital necesita un codificador médico profesional?](https://www.intelimedica.ai/blog/por-que-su-hospital-necesita-un-codificador-medico.html) (2024-11-14, Italo Marroquín): 5 razones para contar con un codificador médico profesional: documentación precisa, facturación y reembolsos, cumplimiento normativo, mejores datos y más tiempo para el paciente.
+- [Desafíos frecuentes para las redes de proveedores: retos y soluciones en el sector de gastos médicos](https://www.intelimedica.ai/blog/desafios-redes-de-proveedores-gastos-medicos.html) (2024-11-14, Pami Mendizabal): Los 5 desafíos más frecuentes de las redes de proveedores en seguros de gastos médicos (costos, satisfacción, tecnología, cumplimiento y educación) y cómo resolverlos.
+
+## Temas de especialidad
+- Codificación médica CPT®, ICD-10-CM/PCS y modificadores (por ejemplo, el modificador -50 para procedimientos bilaterales).
+- La “Tabla de California” (edición 2004 de CPT®) usada por aseguradoras en Guatemala para pagar honorarios médicos.
+- Negociación de tarifas y paquetes con aseguradoras, redes de proveedores y guerras de precios en salud.
+- Ciclo de ingresos, glosas y reclamos de gastos médicos en Guatemala y Latinoamérica.

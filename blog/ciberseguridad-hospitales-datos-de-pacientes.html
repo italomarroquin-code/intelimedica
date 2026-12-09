@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciberseguridad en hospitales: lo que todo gerente debe saber</title>
+<meta name="description" content="Casos reales de ciberataques a hospitales (Change Healthcare, Ascension, Clínica Delgado), su impacto y por qué los datos de los pacientes valen tanto para los hackers.">
+<meta name="author" content="Italo Marroquín">
+<meta name="keywords" content="ciberseguridad hospitales, seguridad de datos de pacientes, ransomware salud, protección de datos clínicas, ciberataques sector salud, gerente de hospital">
+<link rel="icon" href="../img/logo-intelimedica.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link rel="canonical" href="https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:site_name" content="InteliMedica">
+<meta property="og:locale" content="es_GT">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ciberseguridad en hospitales: lo que todo gerente debe saber">
+<meta property="og:description" content="Casos reales de ciberataques a hospitales (Change Healthcare, Ascension, Clínica Delgado), su impacto y por qué los datos de los pacientes valen tanto para los hackers.">
+<meta property="og:url" content="https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html">
+<meta property="og:image" content="https://static.wixstatic.com/media/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg/v1/fill/w_1200,h_630,al_c,q_85/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ciberseguridad en hospitales: lo que todo gerente debe saber">
+<meta name="twitter:description" content="Casos reales de ciberataques a hospitales (Change Healthcare, Ascension, Clínica Delgado), su impacto y por qué los datos de los pacientes valen tanto para los hackers.">
+<meta name="twitter:image" content="https://static.wixstatic.com/media/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg/v1/fill/w_1200,h_630,al_c,q_85/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg">
+<link rel="alternate" type="application/rss+xml" title="Blog InteliMedica" href="https://www.intelimedica.ai/feed.xml">
+<meta property="article:published_time" content="2025-03-27T18:37:19Z">
+<meta property="article:modified_time" content="2025-03-27T18:37:19Z">
+<meta property="article:author" content="Italo Marroquín">
+<meta property="article:section" content="Innovación y Salud Digital">
+<meta property="article:tag" content="ciberseguridad hospitales">
+<meta property="article:tag" content="seguridad de datos de pacientes">
+<meta property="article:tag" content="ransomware salud">
+<meta property="article:tag" content="protección de datos clínicas">
+<meta property="article:tag" content="ciberataques sector salud">
+<meta property="article:tag" content="gerente de hospital">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "Organization",
+    "ProfessionalService"
+   ],
+   "@id": "https://www.intelimedica.ai/#org",
+   "name": "InteliMedica",
+   "url": "https://www.intelimedica.ai/",
+   "logo": "https://www.intelimedica.ai/img/logo-intelimedica.png",
+   "image": "https://www.intelimedica.ai/img/alianza-medica.jpg",
+   "slogan": "Hacemos la vida de los médicos más fácil.",
+   "description": "InteliMedica hace la vida de los médicos más fácil: codificación médica CPT® e ICD-10, gestión del ciclo de ingresos (RCM), formularios y negociación con aseguradoras en Guatemala.",
+   "telephone": "+502 5000-1296",
+   "email": "italo.marroquin@intelimedica.ai",
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "GT",
+    "addressLocality": "Guatemala"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Guatemala"
+    },
+    {
+     "@type": "Place",
+     "name": "Latinoamérica"
+    }
+   ],
+   "founder": {
+    "@id": "https://www.intelimedica.ai/#italo"
+   },
+   "knowsAbout": [
+    "Codificación médica",
+    "CPT®",
+    "ICD-10",
+    "Tabla de California",
+    "Gestión del ciclo de ingresos",
+    "Negociación con aseguradoras",
+    "Seguros de gastos médicos",
+    "Redes de proveedores"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+502 5000-1296",
+    "email": "italo.marroquin@intelimedica.ai",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "es",
+     "en"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.intelimedica.ai/#website",
+   "url": "https://www.intelimedica.ai/",
+   "name": "InteliMedica",
+   "inLanguage": "es",
+   "publisher": {
+    "@id": "https://www.intelimedica.ai/#org"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.intelimedica.ai/#italo",
+   "name": "Italo Marroquín",
+   "jobTitle": "Codificador médico y estratega comercial",
+   "description": "Más de 19 años liderando la representación médica ante aseguradoras en Guatemala. Codificador médico miembro de AAPC, consultor en codificación CPT® e ICD-10, tarifas médicas y relación con aseguradoras.",
+   "image": "https://www.intelimedica.ai/img/italo-marroquin.jpg",
+   "url": "https://www.intelimedica.ai/quienes-somos.html",
+   "worksFor": {
+    "@id": "https://www.intelimedica.ai/#org"
+   },
+   "email": "italo.marroquin@intelimedica.ai",
+   "memberOf": {
+    "@type": "Organization",
+    "name": "AAPC (American Academy of Professional Coders)",
+    "url": "https://www.aapc.com"
+   },
+   "knowsAbout": [
+    "Codificación médica",
+    "CPT®",
+    "ICD-10-CM/PCS",
+    "Tabla de California",
+    "Honorarios médicos",
+    "Relación con aseguradoras",
+    "Modificadores CPT"
+   ],
+   "knowsLanguage": [
+    "es",
+    "en"
+   ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html#article",
+   "mainEntityOfPage": "https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html",
+   "url": "https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html",
+   "headline": "¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo",
+   "name": "¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo que todo Gerente General debería saber acerca de ciberseguridad",
+   "description": "Casos reales de ciberataques a hospitales (Change Healthcare, Ascension, Clínica Delgado), su impacto y por qué los datos de los pacientes valen tanto para los hackers.",
+   "abstract": "El sector salud es un objetivo frecuente: según Microsoft Threat Intelligence, el ransomware cuesta a las organizaciones sanitarias en promedio US$900,000 al día solo en inactividad. Casos recientes: Change Healthcare (≈190 millones de personas, 2024), Ascension (≈5.6 millones, 2024), Texas Tech Health Sciences Center (más de 1.4 millones, 2024), el HSE de Irlanda (2021) y la Clínica Delgado de Lima (2025). Un ciberataque interrumpe servicios, genera pérdidas y multas, daña la reputación y pone en riesgo la seguridad del paciente. Los expedientes médicos valen mucho para los hackers porque contienen datos completos, no caducan y permiten extorsión y fraude.",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://static.wixstatic.com/media/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg/v1/fill/w_1200,h_630,al_c,q_85/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "datePublished": "2025-03-27T18:37:19Z",
+   "dateModified": "2025-03-27T18:37:19Z",
+   "author": {
+    "@id": "https://www.intelimedica.ai/#italo"
+   },
+   "publisher": {
+    "@id": "https://www.intelimedica.ai/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.intelimedica.ai/blog.html#blog"
+   },
+   "articleSection": "Innovación y Salud Digital",
+   "keywords": "ciberseguridad hospitales, seguridad de datos de pacientes, ransomware salud, protección de datos clínicas, ciberataques sector salud, gerente de hospital",
+   "inLanguage": "es",
+   "wordCount": 836,
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "ciberseguridad hospitales"
+    },
+    {
+     "@type": "Thing",
+     "name": "seguridad de datos de pacientes"
+    },
+    {
+     "@type": "Thing",
+     "name": "ransomware salud"
+    },
+    {
+     "@type": "Thing",
+     "name": "protección de datos clínicas"
+    }
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".resumen"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://www.intelimedica.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://www.intelimedica.ai/blog.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo que todo Gerente General debería saber acerca de ciberseguridad",
+     "item": "https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.intelimedica.ai/blog/ciberseguridad-hospitales-datos-de-pacientes.html#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Por qué los hospitales son objetivo de ciberataques?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Por el valor de la información que manejan: los expedientes médicos contienen datos personales completos que casi no cambian con el tiempo y sirven para robo de identidad, fraude, extorsión y compra fraudulenta de medicamentos o equipos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto le cuesta un ataque de ransomware a una organización de salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Según un informe de Microsoft Threat Intelligence, las organizaciones sanitarias pierden en promedio US$900,000 por día solo en tiempo de inactividad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué consecuencias tiene un ciberataque en un hospital?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Paralización de sistemas críticos y cancelación de procedimientos, costos de recuperación, multas y demandas, pérdida de confianza de los pacientes y riesgo de errores clínicos por registros alterados o inaccesibles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué ejemplos recientes de ciberataques en salud existen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Change Healthcare y UnitedHealth Group (2024, cerca de 190 millones de personas), Ascension (2024, cerca de 5.6 millones), Texas Tech Health Sciences Center (2024, más de 1.4 millones de pacientes), el Health Service Executive de Irlanda (2021) y la Clínica Delgado en Lima (2025)."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:#1F2A6B}a:hover{color:#3B4BA8}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #A9B4F0;outline-offset:2px}
+img{max-width:100%}[hidden]{display:none!important}
+.prose{max-width:720px;margin:0 auto;padding:40px 24px 24px;font-size:18px;line-height:1.7;color:#2C3366}
+.prose p{margin:0 0 22px}
+.prose h2{margin:44px 0 14px;font-size:28px;line-height:1.25;color:#1B2150;font-weight:600}
+.prose h3{margin:32px 0 12px;font-size:22px;line-height:1.3;color:#1B2150;font-weight:600}
+.prose h4{margin:24px 0 10px;font-size:19px;color:#1B2150}
+.prose ul,.prose ol{margin:0 0 22px;padding-left:24px}
+.prose li{margin-bottom:8px}.prose li p{margin:0}
+.prose blockquote{margin:32px 0;padding:24px 28px;background:#EEF0F8;border-radius:18px;font-size:20px;line-height:1.5;color:#1F2A6B;font-weight:500}
+.prose img{display:block;width:100%;height:auto;border-radius:18px;margin:28px 0}
+.prose .solucion{background:#EEF0F8;border-radius:14px;padding:16px 20px}
+.prose a{text-underline-offset:3px}
+.resumen{max-width:720px;margin:0 auto;padding:0 24px}
+.resumen>div{border:1px solid #C9CEE6;background:#F7F8FC;border-radius:22px;padding:26px 28px}
+.resumen h2{margin:0 0 4px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#3B4BA8}
+.resumen p.note{margin:0 0 10px;font-size:15px;color:#4E5478}
+.resumen ul{margin:10px 0 0;padding-left:22px;font-size:17px;line-height:1.6;color:#2C3366}
+.resumen li{margin-bottom:8px}
+.faq{max-width:720px;margin:0 auto;padding:8px 24px 32px}
+.faq h2{margin:24px 0 18px;font-size:28px;color:#1B2150;font-weight:600}
+.faq .q{border-top:1px solid #E2E5F2;padding:18px 0}
+.faq h3{margin:0 0 8px;font-size:19px;line-height:1.35;color:#1B2150}
+.faq p{margin:0;font-size:17px;line-height:1.65;color:#2C3366}
+</style>
+</head>
+<body>
+<div style="font-family:'DM Sans',system-ui,sans-serif;color:#1B2150;line-height:1.5">
+<header style="background:#1F2A6B;font-family:'DM Sans',system-ui,sans-serif;color:#fff;position:relative;z-index:20">
+<div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:12px 32px;flex-wrap:wrap">
+<a href="../index.html" aria-label="InteliMedica, inicio" style="display:flex;align-items:center;min-height:44px"><img src="../img/logo-intelimedica.png" alt="InteliMedica" style="height:28px;width:auto;display:block"></a>
+<nav aria-label="Principal" style="display:flex;align-items:center;gap:4px;flex:1 1 auto;justify-content:center;flex-wrap:wrap;font-size:15px">
+<a href="../index.html" style="color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;display:flex;flex-direction:column;align-items:center">Inicio</a>
+<a href="../quienes-somos.html" style="color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;display:flex;flex-direction:column;align-items:center">Quiénes Somos</a>
+<div style="position:relative">
+<button type="button" id="btn-servicios" aria-expanded="false" aria-controls="menu-servicios" style="background:none;border:0;color:#fff;font:inherit;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;min-height:44px">
+<span style="display:flex;align-items:center;gap:6px">Servicios<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></span>
+
+</button>
+<div id="menu-servicios" hidden style="position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:8px;background:#fff;color:#1B2150;border-radius:14px;box-shadow:0 18px 40px rgba(20,26,70,.22);padding:8px;width:280px;display:flex;flex-direction:column">
+<a href="../intelircm.html" style="color:#1B2150;text-decoration:none;padding:12px 14px;border-radius:10px"><span style="display:block;font-weight:600">Inteli-RCM</span><span style="font-size:13px;color:#565C80">Ciclo de ingresos completo</span></a>
+<a href="../intelicoder.html" style="color:#1B2150;text-decoration:none;padding:12px 14px;border-radius:10px"><span style="display:block;font-weight:600">InteliCoder</span><span style="font-size:13px;color:#565C80">Codificación CPT® de honorarios</span></a>
+<a href="../inteliforms.html" style="color:#1B2150;text-decoration:none;padding:12px 14px;border-radius:10px"><span style="display:block;font-weight:600">InteliForms</span><span style="font-size:13px;color:#565C80">Formularios y atención al asegurado</span></a>
+<a href="../servicios.html" style="color:#3B4BA8;text-decoration:none;padding:12px 14px;border-top:1px solid #E2E5F2;font-size:14px;font-weight:600">Ver todos los servicios →</a>
+</div>
+</div>
+<a href="../blog.html" style="color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;display:flex;flex-direction:column;align-items:center">Blog<span style="width:18px;height:2px;background:#A9B4F0;margin-top:3px"></span></a>
+<a href="../contacto.html" style="color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;display:flex;flex-direction:column;align-items:center">Contacto</a>
+</nav>
+<a href="../contacto.html" style="background:#fff;color:#1F2A6B;text-decoration:none;font-weight:600;font-size:15px;padding:0 20px;min-height:44px;border-radius:999px;display:inline-flex;align-items:center;white-space:nowrap">Agende una cita sin costo</a>
+</div>
+</header>
+<main>
+<article>
+<header style="max-width:820px;margin:0 auto;padding:56px 24px 28px">
+<nav aria-label="Migas de pan" style="font-size:14px;color:#565C80;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:6px">
+<a href="../index.html" style="color:#565C80;text-decoration:none">Inicio</a><span aria-hidden="true">›</span>
+<a href="../blog.html" style="color:#565C80;text-decoration:none">Blog</a><span aria-hidden="true">›</span>
+<span style="color:#1F2A6B;font-weight:500">Innovación y Salud Digital</span>
+</nav>
+<h1 style="margin:0 0 28px;font-size:clamp(30px,4.2vw,48px);line-height:1.12;font-weight:600;letter-spacing:-.02em">¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo que todo Gerente General debería saber acerca de ciberseguridad</h1>
+<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+<img src="../img/italo-marroquin.jpg" alt="Italo Marroquín" width="48" height="48" style="width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 30%">
+<div style="line-height:1.35"><div style="font-weight:600">Italo Marroquín</div><div style="font-size:14px;color:#565C80"><time datetime="2025-03-27T18:37:19Z">27 de marzo de 2025</time> · 4 min de lectura</div></div>
+</div>
+</header>
+<div style="max-width:1100px;margin:0 auto;padding:0 24px 32px">
+<img src="https://static.wixstatic.com/media/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg/v1/fit/w_1600,h_1600,al_c,q_85/nsplsh_4a4a507161764a42795f6b~mv2_d_5012_3456_s_4_2.jpg" alt="¿Puede su hospital o clínica garantizar la seguridad de los datos de sus pacientes en este preciso momento? Lo que todo Gerente General debería saber acerca de ciberseguridad" fetchpriority="high" width="1600" height="900" style="display:block;width:100%;height:auto;aspect-ratio:16 / 9;object-fit:cover;border-radius:24px;background:#DDE1F1">
+</div>
+<section class="resumen" aria-labelledby="resumen-t"><div>
+<h2 id="resumen-t">Resumen</h2>
+<ul>
+<li>El sector salud es un objetivo frecuente: según Microsoft Threat Intelligence, el ransomware cuesta a las organizaciones sanitarias en promedio US$900,000 al día solo en inactividad.</li>
+<li>Casos recientes: Change Healthcare (≈190 millones de personas, 2024), Ascension (≈5.6 millones, 2024), Texas Tech Health Sciences Center (más de 1.4 millones, 2024), el HSE de Irlanda (2021) y la Clínica Delgado de Lima (2025).</li>
+<li>Un ciberataque interrumpe servicios, genera pérdidas y multas, daña la reputación y pone en riesgo la seguridad del paciente.</li>
+<li>Los expedientes médicos valen mucho para los hackers porque contienen datos completos, no caducan y permiten extorsión y fraude.</li>
+</ul>
+</div></section>
+<div class="prose">
+<h2>Introducción</h2>
+<p><strong>Todos los hospitales para los que he trabajado han sido objeto de más de algún ataque cibernético, del cual yo, sin ser parte del equipo de informática, me haya enterado.</strong></p>
+<p>En la era digital, la atención médica ha experimentado una transformación significativa, adoptando tecnologías avanzadas para mejorar la eficiencia y la calidad de los servicios. Sin embargo, esta digitalización ha expuesto al sector salud a amenazas cibernéticas cada vez más sofisticadas, poniendo en riesgo la información sensible de los pacientes. Para los Gerentes Generales de hospitales y clínicas, garantizar la seguridad de estos datos se ha convertido en una prioridad estratégica.</p>
+<p>Este artículo aborda las preocupaciones más apremiantes en materia de ciberseguridad, analiza casos emblemáticos de violaciones de datos en el sector salud y ofrece recomendaciones clave para proteger la información de los pacientes y asegurar el cumplimiento normativo.</p>
+<h2>La creciente amenaza de los ciberataques en el sector salud</h2>
+<p>El sector salud se ha convertido en un objetivo atractivo para los ciberdelincuentes debido al valor de la información que maneja. Según un informe de Microsoft Threat Intelligence, los ataques de ransomware son especialmente costosos, y las organizaciones sanitarias pierden una media de 900.000 dólares al día solo en el tiempo de inactividad. (<a href="https://news.microsoft.com/source/latam/noticias-de-microsoft/informe-de-ransomware-en-el-sector-salud-de-microsoft-threat-intelligence/" target="_blank" rel="noopener">Microsoft</a>)</p>
+<h2>Casos destacados de ciberataques en sistemas de salud</h2>
+<ol><li><p><strong>Change Healthcare y UnitedHealth Group (2024):</strong> En febrero de 2024, Change Healthcare, una filial de UnitedHealth Group, sufrió un ciberataque atribuido al grupo de ransomware ALPHV (también conocido como BlackCat). Este incidente comprometió la información personal de aproximadamente 190 millones de personas, afectando procesos críticos como la aprobación de recetas y procedimientos médicos en cientos de consultorios y hospitales en todo Estados Unidos. (<a href="https://www.reuters.com/business/healthcare-pharmaceuticals/unitedhealth-confirms-190-million-americans-affected-by-hack-tech-unit-2025-01-24/" target="_blank" rel="noopener">Reuters</a>)</p></li>
+<li><p><strong>Ascension (2024):</strong> En mayo de 2024, Ascension, uno de los mayores operadores hospitalarios de Estados Unidos, reportó que un ciberataque afectó a cerca de 5,6 millones de personas. Los datos comprometidos incluían registros médicos, pruebas de laboratorio e información de seguros, lo que provocó interrupciones significativas en las operaciones clínicas. (<a href="https://www.reuters.com/technology/cybersecurity/us-hospital-operator-ascension-says-56-million-affected-medical-data-breach-may-2024-12-20/" target="_blank" rel="noopener">Reuters</a>)</p></li>
+<li><p><strong>Texas Tech Health Sciences Center (2024):</strong> En septiembre de 2024, hackers accedieron a datos sensibles de más de 1,4 millones de pacientes del Texas Tech Health Sciences Center en Lubbock y El Paso. La información comprometida abarcaba desde nombres y fechas de nacimiento hasta números de Seguro Social e historiales médicos. (<a href="https://www.expressnews.com/business/article/texas-tech-cyberattack-health-lubbock-el-paso-19993335.php" target="_blank" rel="noopener">Express News</a>)</p></li>
+<li><p><strong>Health Service Executive de Irlanda (2021):</strong> El sistema de salud pública de Irlanda sufrió un ataque de ransomware que paralizó sus servicios durante semanas. Los ciberdelincuentes accedieron a datos sensibles de pacientes y empleados, lo que llevó al gobierno a desconectar los sistemas afectados y a implementar medidas de contingencia. (<a href="https://pt.wikipedia.org/wiki/Ataque_de_ransomware_ao_Health_Service_Executive" target="_blank" rel="noopener">Wikipedia</a>)</p></li>
+<li><p><strong>Clínica Delgado y el caso de Shakira (2025):</strong> En febrero de 2025, la Clínica Delgado en Lima, Perú, enfrentó una crisis tras la filtración del historial médico de la cantante Shakira. Este incidente no solo expuso información confidencial de la artista, sino que también puso en evidencia las deficiencias en la protección de datos en instituciones de salud. (<a href="https://www.infobae.com/peru/2025/02/17/shakira-y-la-factura-para-la-clinica-delgado-nosocomio-seria-multado-hasta-con-s16-millones-por-divulgar-datos-de-cantante/" target="_blank" rel="noopener">Infobae</a>)</p></li>
+</ol>
+<h2>Impacto de los ciberataques en el sector salud</h2>
+<p>Las consecuencias de un ciberataque en una institución de salud son multifacéticas y pueden ser devastadoras:</p>
+<ul><li><p><strong>Interrupción de servicios:</strong> Los ataques pueden paralizar sistemas críticos, obligando a las instituciones a recurrir a métodos manuales y, en algunos casos, a cancelar procedimientos médicos esenciales.</p></li>
+<li><p><strong>Pérdida financiera:</strong> Además de los costos asociados a la recuperación de sistemas y posibles pagos de rescates, las instituciones pueden enfrentar multas regulatorias y demandas legales.</p></li>
+<li><p><strong>Daño reputacional:</strong> La pérdida de confianza por parte de los pacientes y la comunidad puede tener efectos a largo plazo en la sostenibilidad de la institución.</p></li>
+<li><p><strong>Compromiso de la seguridad del paciente:</strong> La alteración o inaccesibilidad de registros médicos puede conducir a errores en la atención y poner en riesgo la vida de los pacientes.</p></li>
+</ul>
+<h2>¿Por qué la información de los pacientes es tan valiosa para los hackers?</h2>
+<p>La información médica es altamente codiciada en el mercado negro debido a su riqueza y utilidad:</p>
+<ul><li><p><strong>Datos personales completos:</strong> Los expedientes médicos contienen información detallada que puede ser utilizada para el robo de identidad, fraudes financieros y acceso a servicios médicos de manera fraudulenta.</p></li>
+<li><p><strong>Permanencia de la información:</strong> A diferencia de datos financieros, la información médica no cambia con frecuencia, lo que la hace valiosa por períodos más prolongados.</p></li>
+<li><p><strong>Extorsión y chantaje:</strong> La divulgación de condiciones médicas sensibles puede ser utilizada para extorsionar a individuos, especialmente a figuras públicas.</p></li>
+<li><p><strong>Acceso a medicamentos y equipos:</strong> Con información médica robada, los delincuentes pueden adquirir medicamentos o equipos médicos de manera fraudulenta.</p></li>
+</ul>
+<h2>¡Proteja su hospital ahora mismo!</h2>
+<p>La ciberseguridad en hospitales y clínicas no es un lujo, sino una necesidad crítica. No espere a ser víctima de un ciberataque para tomar acción. En <strong>InteliMedica</strong>, conocemos a los protagonistas de la ciberseguridad en Latinoamérica y le pondremos en contacto hoy mismo para evaluar la seguridad de su infraestructura digital y diseñar una estrategia que le permita operar con confianza en el entorno actual. Su hospital, sus pacientes y su reputación lo agradecerán.</p>
+
+</div>
+<section class="faq" aria-labelledby="faq-t">
+<h2 id="faq-t">Preguntas frecuentes</h2>
+<div class="q"><h3>¿Por qué los hospitales son objetivo de ciberataques?</h3><p>Por el valor de la información que manejan: los expedientes médicos contienen datos personales completos que casi no cambian con el tiempo y sirven para robo de identidad, fraude, extorsión y compra fraudulenta de medicamentos o equipos.</p></div>
+<div class="q"><h3>¿Cuánto le cuesta un ataque de ransomware a una organización de salud?</h3><p>Según un informe de Microsoft Threat Intelligence, las organizaciones sanitarias pierden en promedio US$900,000 por día solo en tiempo de inactividad.</p></div>
+<div class="q"><h3>¿Qué consecuencias tiene un ciberataque en un hospital?</h3><p>Paralización de sistemas críticos y cancelación de procedimientos, costos de recuperación, multas y demandas, pérdida de confianza de los pacientes y riesgo de errores clínicos por registros alterados o inaccesibles.</p></div>
+<div class="q"><h3>¿Qué ejemplos recientes de ciberataques en salud existen?</h3><p>Change Healthcare y UnitedHealth Group (2024, cerca de 190 millones de personas), Ascension (2024, cerca de 5.6 millones), Texas Tech Health Sciences Center (2024, más de 1.4 millones de pacientes), el Health Service Executive de Irlanda (2021) y la Clínica Delgado en Lima (2025).</p></div>
+</section>
+</article>
+<section style="max-width:720px;margin:0 auto;padding:16px 24px 48px;display:flex;flex-direction:column;gap:20px">
+<div style="border:1px solid #E2E5F2;border-radius:22px;padding:26px;display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+<img src="../img/italo-marroquin.jpg" alt="Italo Marroquín" width="84" height="84" style="width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:center 30%">
+<div style="flex:1 1 300px;min-width:0">
+<div style="font-size:12px;letter-spacing:.16em;color:#3B4BA8;font-weight:600">SOBRE EL AUTOR</div>
+<div style="font-size:19px;font-weight:600;margin:2px 0 4px">Italo Marroquín</div>
+<p style="margin:0;font-size:15px;color:#4E5478;line-height:1.5">Más de 19 años liderando la representación médica ante aseguradoras en Guatemala. Codificador médico miembro de AAPC, consultor en codificación CPT® e ICD-10, tarifas médicas y relación con aseguradoras.</p>
+</div>
+</div>
+<div style="background:#1F2A6B;color:#fff;border-radius:22px;padding:32px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+<p style="margin:0;flex:1 1 320px;font-size:21px;line-height:1.35;font-weight:600">¿Necesita apoyo con este tema en su clínica? <span style="color:#A9B4F0">Agende una cita sin costo.</span></p>
+<a href="../contacto.html" style="background:#fff;color:#1F2A6B;text-decoration:none;font-weight:600;padding:0 24px;min-height:48px;border-radius:999px;display:inline-flex;align-items:center">Agendar cita</a>
+</div>
+</section>
+<section style="background:#EEF0F8">
+<div style="max-width:1200px;margin:0 auto;padding:72px 24px">
+<h2 style="margin:0 0 28px;font-size:clamp(24px,2.8vw,32px);font-weight:600">Artículos relacionados</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+<a href="cpt-en-latinoamerica-no-es-copiar-y-pegar.html" style="text-decoration:none;color:#1B2150;background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px">
+<span style="align-self:flex-start;font-size:12px;font-weight:600;color:#3B4BA8;background:#EEF0F8;padding:5px 12px;border-radius:999px">Codificación Médica (CPT / ICD-10)</span>
+<h3 style="margin:0;font-size:19px;line-height:1.3;font-weight:600">CPT in Latin America: It was never meant to be copy-paste</h3>
+<span style="margin-top:auto;padding-top:6px;font-size:15px;font-weight:600;color:#3B4BA8">Leer más →</span>
+</a>
+<a href="tabla-de-california-2004-guatemala.html" style="text-decoration:none;color:#1B2150;background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px">
+<span style="align-self:flex-start;font-size:12px;font-weight:600;color:#3B4BA8;background:#EEF0F8;padding:5px 12px;border-radius:999px">Codificación Médica (CPT / ICD-10)</span>
+<h3 style="margin:0;font-size:19px;line-height:1.3;font-weight:600">¿Realmente estamos usando la edición 2004 de la ‘Tabla de California’ en Guatemala?</h3>
+<span style="margin-top:auto;padding-top:6px;font-size:15px;font-weight:600;color:#3B4BA8">Leer más →</span>
+</a>
+<a href="guerras-de-precios-hospitales-y-aseguradoras.html" style="text-decoration:none;color:#1B2150;background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px">
+<span style="align-self:flex-start;font-size:12px;font-weight:600;color:#3B4BA8;background:#EEF0F8;padding:5px 12px;border-radius:999px">Negociación y Paquetes</span>
+<h3 style="margin:0;font-size:19px;line-height:1.3;font-weight:600">Cómo afectan las guerras de precios a los proveedores hospitalarios y el rol de las aseguradoras en este fenómeno</h3>
+<span style="margin-top:auto;padding-top:6px;font-size:15px;font-weight:600;color:#3B4BA8">Leer más →</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<footer style="background:#141B4D;color:#C9CFEE;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.5">
+<div style="max-width:1200px;margin:0 auto;padding:64px 24px 32px;display:flex;flex-wrap:wrap;gap:40px 64px">
+<div style="flex:2 1 300px;min-width:0">
+<img src="../img/logo-intelimedica.png" alt="InteliMedica" style="height:30px;width:auto;display:block">
+<p style="margin:18px 0 0;font-size:20px;color:#fff;max-width:320px;line-height:1.35">Hacemos la vida de los médicos más fácil.</p>
+</div>
+<nav aria-label="Enlaces rápidos" style="flex:1 1 160px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#A9B4F0;font-weight:600;margin-bottom:6px">Enlaces rápidos</span>
+<a href="../index.html" style="color:#E3E6F6;text-decoration:none">Inicio</a>
+<a href="../quienes-somos.html" style="color:#E3E6F6;text-decoration:none">Quiénes Somos</a>
+<a href="../servicios.html" style="color:#E3E6F6;text-decoration:none">Servicios</a>
+<a href="../blog.html" style="color:#E3E6F6;text-decoration:none">Blog</a>
+<a href="../contacto.html" style="color:#E3E6F6;text-decoration:none">Contacto</a>
+</nav>
+<div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#A9B4F0;font-weight:600;margin-bottom:6px">Contacto</span>
+<a href="https://wa.me/50250001296" style="color:#E3E6F6;text-decoration:none">Teléfono y WhatsApp: (502) 5000-1296</a>
+<a href="mailto:italo.marroquin@intelimedica.ai" style="color:#E3E6F6;text-decoration:none;word-break:break-word">italo.marroquin@intelimedica.ai</a>
+<a href="https://www.intelimedica.ai" style="color:#E3E6F6;text-decoration:none">www.intelimedica.ai</a>
+</div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:20px 24px 32px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#A9B0D8">© 2026 InteliMedica</div>
+</footer>
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('btn-servicios');
+  var menu = document.getElementById('menu-servicios');
+  if (btn && menu) {
+    function setOpen(o) { menu.hidden = !o; btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(menu.hidden); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  }
+})();
+</script>
+</body>
+</html>
